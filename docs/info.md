@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Simple dvd style visualiser for GTA VI Logo
 
 ## How to test
 
-Explain how to use your project
+Output to a screens should be GTA VI logo
 
 ## External hardware
 
